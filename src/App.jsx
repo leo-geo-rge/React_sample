@@ -3,6 +3,7 @@ import Home from "./pages/Home"
 import Features from "./pages/Features"
 import Community from "./pages/Community"
 import Blog from "./pages/Blog"
+import Nav from "./components/Nav"
 
 
 import './App.css'
@@ -10,40 +11,37 @@ import './App.css'
 function App(){
   return (
     <>
-      <header>
-        <h2>Nexcent</h2>
-        <BrowserRouter>
-          <nav id='Nav'>
-            <div id='l1'>
-            <Link to='/' >Home</Link>
-            </div>
-            <div id='l1'>
-            <Link to='/Features' >Features</Link>
-            </div>
-            <div id='l1'>
-            <Link to='/Community' >Community</Link>
-            </div>
-            <div id='l1'>
-            <Link to='/Blog' >Blog</Link>
-            </div>
-          </nav>
-          <Routes>
-            <Route path='/' element={<Home/>}/>
+      
+      <BrowserRouter>
+        <header>
+          <div id='he1'>
+            <img id='im' src="https://react-dom-project-alpha.vercel.app/images/logo.svg" alt="" height={20} width={30} />
+            <h2>Nexcent</h2>
+            <Nav/>
+          </div>
+          <button id="bu">Register Now</button>
+        </header>
+          
+        <Routes>
+            <Route path='/Home' element={<Home/>}/>
             <Route path='/Features' element={<Features/>}/>
             <Route path='/Community' element={<Community/>}/>
             <Route path='/Blog' element={<Blog/>}/>
-          </Routes>
-        </BrowserRouter>
-          
-      </header>
+            <Route path='/' element={<Home/>}/>
+        </Routes>
+      </BrowserRouter>
+        
+      
 
       <footer>
-            <div>
+            <div id='fo1'>
+              <img id='im1' src="https://react-dom-project-alpha.vercel.app/images/logo.svg" alt="" height={30} width={40} />
               <h3>Nexcent</h3>
-              <p>Copyright © 2020 Landify UI Kit. All rights reserved</p>
+              <p>Copyright © 2020 Landify UI Kit.</p>
+              <p> All rights reserved</p>
 
             </div>
-            <div>
+            <div id='fo2'>
               <h3>Company</h3>
               <p>About us</p>
               <p>Blog</p>
@@ -52,7 +50,7 @@ function App(){
               <p>Testimonials</p>
 
             </div>
-            <div>
+            <div id='fo3'>
               <h3>Support</h3>
               <p>Help center</p>
               <p>Terms of service</p>
@@ -60,7 +58,7 @@ function App(){
               <p>Privacy policy</p>
               <p>Status</p>
             </div>
-            <div>
+            <div id='fo4'>
               <h3>Stay up to date</h3>
               
             </div>
