@@ -1,5 +1,5 @@
 import { BrowserRouter,Link,Route,Routes } from 'react-router-dom'
-import Home from "./pages/Home"
+import Home from "./pages/home"
 import Features from "./pages/Features"
 import Community from "./pages/Community"
 import Blog from "./pages/Blog"
