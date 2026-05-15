@@ -1,0 +1,27 @@
+.a{
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#div1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    flex-direction: column;
+}
+#Bu{
+    color: white;
+    display: block;
+    background: green;
+    margin: 10px;
+    width: 8rem;
+    height: 2rem;
+    box-shadow: 0 5px 5px black;
+    justify-content: center;
+  }
+#h1_1{
+    color: black;
+    justify-content: center;
+   }
